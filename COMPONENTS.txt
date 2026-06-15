@@ -1,0 +1,331 @@
+================================================================================
+  MOBILE UI LIBRARY — ОПИСАНИЕ ВСЕХ КОМПОНЕНТОВ
+  React Native CLI · iOS & Android
+  Всего компонентов: 43
+================================================================================
+
+КАК ЗАПУСТИТЬ SHOWCASE (каталог компонентов)
+--------------------------------------------------------------------------------
+1. npm install
+2. cd ios && pod install && cd ..   (только macOS, для iOS)
+3. npm run ios        — iOS симулятор
+   npm run android    — Android эмулятор/устройство
+4. npm start          — Metro bundler (если не запустился автоматически)
+
+На главном экране: список всех компонентов с поиском и фильтрами.
+Нажмите на компонент → увидите описание, живое превью, пропсы и код для копирования.
+
+
+================================================================================
+  UI ЭЛЕМЕНТЫ (16 компонентов)
+================================================================================
+
+1. BUTTON
+   Папка: src/components/Button/
+   Описание: Универсальная кнопка. Варианты: primary, secondary, outline, ghost, danger.
+   Размеры: sm, md, lg. Поддержка иконки (слева/справа), loading, disabled, fullWidth.
+   Текст через title или children. Стили через style, textStyle, containerStyle.
+   Импорт: import { Button } from './src';
+
+2. INPUT
+   Папка: src/components/Input/
+   Описание: Текстовое поле с label, error, hint, иконками слева/справа.
+   Подсветка при фокусе. Все стандартные пропсы TextInput.
+   Импорт: import { Input } from './src';
+
+3. SEARCHINPUT
+   Папка: src/components/SearchInput/
+   Описание: Поле поиска с закруглёнными краями, кнопкой очистки (✕) и onSubmit.
+   Импорт: import { SearchInput } from './src';
+
+4. LINK
+   Папка: src/components/Link/
+   Описание: Кликабельная ссылка. Размеры sm/md/lg, подчёркивание, иконка.
+   Импорт: import { Link } from './src';
+
+5. BADGE
+   Папка: src/components/Badge/
+   Описание: Цветная метка. Варианты: primary, secondary, success, warning, error.
+   Импорт: import { Badge } from './src';
+
+6. AVATAR
+   Папка: src/components/Avatar/
+   Описание: Аватар с фото (source) или инициалами (name). Размеры sm/md/lg/xl.
+   Индикатор online (зелёная точка).
+   Импорт: import { Avatar } from './src';
+
+7. CHECKBOX
+   Папка: src/components/Checkbox/
+   Описание: Чекбокс с опциональной подписью. onChange(checked).
+   Импорт: import { Checkbox } from './src';
+
+8. SWITCH
+   Папка: src/components/Switch/
+   Описание: Переключатель вкл/выкл с анимацией thumb.
+   Импорт: import { Switch } from './src';
+
+9. RADIO
+   Папка: src/components/Radio/
+   Описание: Радиокнопка для выбора одного варианта из группы.
+   Импорт: import { Radio } from './src';
+
+10. DIVIDER
+    Папка: src/components/Divider/
+    Описание: Разделитель горизонтальный/вертикальный. Опция text — линия с текстом.
+    Импорт: import { Divider } from './src';
+
+11. SPINNER
+    Папка: src/components/Spinner/
+    Описание: ActivityIndicator-обёртка. Размеры sm/md/lg, кастомный color.
+    Импорт: import { Spinner } from './src';
+
+12. SKELETON
+    Папка: src/components/Skeleton/
+    Описание: Пульсирующая заглушка при загрузке. Варианты: text, title, avatar, card.
+    Импорт: import { Skeleton } from './src';
+
+13. CHIP
+    Папка: src/components/Chip/
+    Описание: Тег/фильтр. active, outline, onClose для удаления.
+    Импорт: import { Chip } from './src';
+
+14. RATING
+    Папка: src/components/Rating/
+    Описание: Звёзды рейтинга 0-5. showCount + count для числа отзывов.
+    Импорт: import { Rating } from './src';
+
+15. PROGRESSBAR
+    Папка: src/components/ProgressBar/
+    Описание: Полоса прогресса 0-100%. Размеры sm/md/lg.
+    Импорт: import { ProgressBar } from './src';
+
+16. TOAST
+    Папка: src/components/Toast/
+    Описание: Всплывающее уведомление снизу. Варианты: default, success, error, warning.
+    Автоскрытие через duration (мс).
+    Импорт: import { Toast } from './src';
+
+
+================================================================================
+  НАВИГАЦИЯ (5 компонентов)
+================================================================================
+
+17. HEADER
+    Папка: src/components/Header/
+    Описание: Заголовок экрана. title, subtitle, showBack, onBack.
+    Слоты: leftAction, rightAction.
+    Импорт: import { Header } from './src';
+
+18. MOBILEHEADER
+    Папка: src/components/MobileHeader/
+    Описание: Хедер интернет-магазина. Меню (☰), поиск, корзина с бейджем cartCount.
+    Импорт: import { MobileHeader } from './src';
+
+19. TABS
+    Папка: src/components/Tabs/
+    Описание: Горизонтальные табы с подчёркиванием активного. Поддержка badge.
+    Импорт: import { Tabs } from './src';
+
+20. BOTTOMTABS
+    Папка: src/components/BottomTabs/
+    Описание: Нижняя навигация. Дефолтные иконки для home/catalog/cart/profile.
+    Данные: bottomTabItems из mocks.
+    Импорт: import { BottomTabs, bottomTabItems } from './src';
+
+21. DRAWER
+    Папка: src/components/Drawer/
+    Описание: Боковое меню с анимацией slide + overlay. Данные: drawerItems из mocks.
+    Импорт: import { Drawer, drawerItems } from './src';
+
+
+================================================================================
+  СЕКЦИИ И LAYOUT (7 компонентов)
+================================================================================
+
+22. SECTION
+    Папка: src/components/Section/
+    Описание: Секция с title, subtitle, actionLabel («Все») и children.
+    Импорт: import { Section } from './src';
+
+23. CARD
+    Папка: src/components/Card/
+    Описание: Карточка-контейнер. variant: elevated | outlined | flat. onPress — кликабельная.
+    Импорт: import { Card } from './src';
+
+24. LIST
+    Папка: src/components/List/
+    Описание: FlatList-обёртка. Элементы: id, title, subtitle, left, right.
+    Импорт: import { List } from './src';
+
+25. MODAL
+    Папка: src/components/Modal/
+    Описание: Центральное модальное окно. title, children, confirmLabel, cancelLabel,
+    onConfirm, onCancel, onClose. Закрытие по overlay.
+    Импорт: import { Modal } from './src';
+
+26. BOTTOMSHEET
+    Папка: src/components/BottomSheet/
+    Описание: Нижняя модалка (bottom sheet) с анимацией выезда снизу.
+    Handle-полоска, title, scrollable контент, footer-слот для кнопок.
+    Импорт: import { BottomSheet } from './src';
+
+27. EMPTYSTATE
+    Папка: src/components/EmptyState/
+    Описание: Пустое состояние. icon (эмодзи), title, description, actionLabel, onAction.
+    Импорт: import { EmptyState } from './src';
+
+28. STEPPER
+    Папка: src/components/Stepper/
+    Описание: Шаги оформления. steps: [{ id, label }], currentStep (0-based).
+    Импорт: import { Stepper } from './src';
+
+
+================================================================================
+  КОНТЕНТ (2 компонента)
+================================================================================
+
+29. CAROUSEL
+    Папка: src/components/Carousel/
+    Описание: Карусель слайдов. Данные из mocks/sliders.ts (массив объектов SliderItem).
+    Поля слайда: id, title, subtitle, image, link. Точки-индикаторы, overlay с текстом.
+    Импорт: import { Carousel, sliders } from './src';
+
+30. FAQ
+    Папка: src/components/FAQ/
+    Описание: Аккордеон вопрос-ответ с анимацией. Данные из mocks/faq.ts.
+    allowMultiple — открывать несколько сразу.
+    Импорт: import { FAQ, faqItems } from './src';
+
+
+================================================================================
+  ИНТЕРНЕТ-МАГАЗИН (13 компонентов)
+================================================================================
+
+31. FILTER
+    Папка: src/components/Filter/
+    Описание: Панель быстрой фильтрации каталога. Горизонтальные чипы (Скидки, Новинки,
+    Хиты, В наличии), кнопка сортировки (⇅), кнопка «Фильтры» с бейджем количества.
+    Импорт: import { Filter, quickFilters } from './src';
+
+32. FILTERMODAL
+    Папка: src/components/FilterModal/
+    Описание: Полная модалка фильтров в BottomSheet. Группы: категория, цена, рейтинг.
+    Переключатель «Только в наличии». Кнопки «Сбросить» и «Применить».
+    Данные: filterGroups из mocks/filters.ts.
+    Импорт: import { FilterModal, filterGroups } from './src';
+
+33. SORTMODAL
+    Папка: src/components/SortModal/
+    Описание: Модалка сортировки в BottomSheet. Популярность, цена ↑↓, рейтинг, новинки.
+    Данные: sortOptions из mocks/filters.ts.
+    Импорт: import { SortModal, sortOptions } from './src';
+
+34. PRODUCTCARD
+    Папка: src/components/ProductCard/
+    Описание: Карточка товара. product: { id, title, price, oldPrice, image, rating, inStock }.
+    Импорт: import { ProductCard, products } from './src';
+
+35. PRODUCTLIST
+    Папка: src/components/ProductList/
+    Описание: Сетка товаров. data=products, numColumns=2.
+    Импорт: import { ProductList, products } from './src';
+
+36. CATEGORYLIST
+    Папка: src/components/CategoryList/
+    Описание: Горизонтальный скролл категорий. data=categories из mocks.
+    Импорт: import { CategoryList, categories } from './src';
+
+37. CARTITEM
+    Папка: src/components/CartItem/
+    Описание: Одна позиция корзины. +/- количество, удаление, итоговая цена.
+    Импорт: import { CartItem, cartItems } from './src';
+
+38. CART
+    Папка: src/components/Cart/
+    Описание: Полный экран корзины. Список CartItem, итог, кнопка «Оформить заказ».
+    Пустое состояние встроено.
+    Импорт: import { Cart, cartItems } from './src';
+
+39. CHECKOUT
+    Папка: src/components/Checkout/
+    Описание: Форма оформления: имя, телефон, адрес, комментарий + OrderSummary.
+    onSubmit(data: CheckoutFormData).
+    Импорт: import { Checkout, orderSummary } from './src';
+
+40. ORDERSUMMARY
+    Папка: src/components/OrderSummary/
+    Описание: Итоги: subtotal, delivery, discount, total.
+    Импорт: import { OrderSummary, orderSummary } from './src';
+
+41. QUANTITYSELECTOR
+    Папка: src/components/QuantitySelector/
+    Описание: Счётчик +/- с min и max.
+    Импорт: import { QuantitySelector } from './src';
+
+42. PRICETAG
+    Папка: src/components/PriceTag/
+    Описание: Цена, старая цена, процент скидки.
+    Импорт: import { PriceTag } from './src';
+
+43. PROMOCODE
+    Папка: src/components/PromoCode/
+    Описание: Ввод промокода, кнопка «Применить», состояние appliedCode.
+    Импорт: import { PromoCode } from './src';
+
+
+================================================================================
+  ЗАГЛУШКИ ДАННЫХ (src/mocks/)
+================================================================================
+
+sliders.ts       — Carousel: [{ id, title, subtitle, image, link }]
+faq.ts           — FAQ: [{ id, question, answer }]
+products.ts      — products[], categories[]
+cart.ts          — cartItems[], orderSummary { subtotal, delivery, discount, total }
+navigation.ts    — bottomTabItems[], drawerItems[]
+filters.ts       — filterGroups[], sortOptions[], quickFilters[]
+
+
+================================================================================
+  ТЕМА (src/theme/)
+================================================================================
+
+colors.ts        — Палитра: primary, gray*, success, error, warning...
+spacing.ts       — xs:4, sm:8, md:12, lg:16, xl:20, xxl:24, xxxl:32
+typography.ts    — h1-h4, body, caption, label, button
+
+
+================================================================================
+  СТРУКТУРА КОМПОНЕНТА
+================================================================================
+
+Каждый компонент в отдельной папке:
+  ComponentName/
+    ComponentName.tsx        — логика и JSX
+    ComponentName.styles.ts  — StyleSheet (модульные стили)
+    index.ts                 — экспорт
+
+Кастомизация через пропсы: style, textStyle, containerStyle и т.д.
+
+
+================================================================================
+  SHOWCASE — КАТАЛОГ КОМПОНЕНТОВ
+================================================================================
+
+Файлы:
+  App.tsx                          — точка входа приложения
+  src/showcase/ShowcaseHome.tsx    — список всех компонентов
+  src/showcase/ComponentDetail.tsx — детальная страница
+  src/showcase/componentRegistry.tsx — описания, превью, код
+  src/showcase/CopyCodeBlock.tsx   — копирование кода в буфер
+
+На детальной странице каждого компонента:
+  - Название и категория
+  - Описание
+  - Живое превью
+  - Таблица всех пропсов
+  - Блок кода с кнопкой «Копировать»
+
+
+================================================================================
+  КОНЕЦ ДОКУМЕНТА
+================================================================================

@@ -1,0 +1,21 @@
+================================================================================
+  ИСПРАВЛЕНИЕ ОШИБКИ iOS BUILD (xcodebuild exit code 65)
+================================================================================
+
+Проект теперь лежит в:
+  ~/Desktop/mobile-ui-library
+
+Если сборка всё ещё падает:
+
+  chmod +x scripts/fix-ios-build.sh
+  ./scripts/fix-ios-build.sh
+  npm run ios
+
+Или вручную:
+  cd ~/Desktop/mobile-ui-library
+  rm -rf ios/Pods ios/build
+  rm -rf ~/Library/Developer/Xcode/DerivedData/MobileUILibraryTemp-*
+  cd ios && pod install && cd ..
+  npm run ios
+
+================================================================================

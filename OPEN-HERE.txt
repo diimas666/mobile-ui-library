@@ -1,0 +1,14 @@
+Проект переехал сюда:
+
+  ~/Desktop/mobile-ui-library
+
+Старая папка «mobile-библиотека компонентов» удалена.
+Все 43 компонента на месте: src/components/
+
+Откройте в Cursor:
+  File → Open Folder → mobile-ui-library
+
+Запуск:
+  cd ~/Desktop/mobile-ui-library
+  npm start
+  npm run ios

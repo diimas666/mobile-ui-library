@@ -1,0 +1,33 @@
+# OSX
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log
+
+# React Native
+.expo/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Metro
+.metro-health-check*
+
+# Build
+android/app/build/
+android/build/
+android/.gradle/
+ios/build/
+ios/Pods/
+*.xcworkspace
+!default.xcworkspace
+
+# Ruby
+vendor/bundle/
+
+# Temp
+_rn_temp_init/
